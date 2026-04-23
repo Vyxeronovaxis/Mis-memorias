@@ -1,0 +1,67 @@
+body {
+    /* Imagen de bosque pixelado */
+    background-image: url('https://pinimg.com'); 
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    overflow: hidden;
+}
+
+/* Oscurece un poco el fondo para que resalte la foto */
+body::before {
+    content: "";
+    position: absolute;
+    top: 0; left: 0; width: 100%; height: 100%;
+    background: rgba(0, 0, 0, 0.3);
+    z-index: -1;
+}
+
+#escenario {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    z-index: 1;
+}
+
+.contenedor-polaroid {
+    background: #fdfdfd;
+    padding: 15px 15px 50px 15px;
+    box-shadow: 15px 15px 0px rgba(0,0,0,0.5);
+    border: 3px solid #222;
+    transform: rotate(-1deg);
+    text-align: center;
+}
+
+.contenedor-polaroid img {
+    max-width: 450px;
+    height: auto;
+    border: 2px solid #222;
+}
+
+#fecha-foto {
+    margin-top: 20px;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 1.3rem;
+    font-weight: bold;
+    color: #333;
+}
+
+.flecha {
+    background: none;
+    border: none;
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+
+.flecha:hover {
+    transform: scale(1.2);
+}
+
+.flecha img {
+    width: 70px;
+}
